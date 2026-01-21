@@ -1,0 +1,118 @@
+/* ====== БАЗОВІ НАЛАШТУВАННЯ ====== */
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+/* ====== ТАБЛИЦЯ ====== */
+.info-table {
+    border-collapse: collapse;
+    width: 600px;
+    margin-bottom: 40px;
+}
+
+.info-table td {
+    border: 1px solid #000;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ВАРІАНТ 02 */
+.row1 {
+    background-color: #028f8f;
+    color: #ffffff;
+}
+
+.row2 {
+    background-color: #f5f502;
+    color: #000000;
+}
+
+/* hover — міняємо кольори */
+.row1:hover {
+    background-color: #f5f502;
+    color: #000000;
+}
+
+.row2:hover {
+    background-color: #028f8f;
+    color: #ffffff;
+}
+
+/* ====== ФІГУРА (ЗАГАЛЬНЕ) ====== */
+.figure {
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+    border: 2px solid #000;
+    position: relative;
+    margin-bottom: 60px;
+}
+
+/* ЛІНІЇ */
+.line {
+    position: absolute;
+    background-color: black;
+}
+
+.vertical {
+    width: 4px;
+    height: 120px;
+    top: 40px;
+    left: 98px;
+}
+
+.horizontal {
+    height: 4px;
+    width: 120px;
+    top: 98px;
+    left: 40px;
+}
+
+/* ТОЧКИ */
+.dot {
+    width: 14px;
+    height: 14px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+}
+
+/* ====== POSITION ====== */
+.top {
+    top: 20px;
+    left: 93px;
+}
+
+.right {
+    top: 93px;
+    right: 20px;
+}
+
+.bottom {
+    bottom: 20px;
+    left: 93px;
+}
+
+.left {
+    top: 93px;
+    left: 20px;
+}
+
+/* ====== TRANSFORM ====== */
+.t-top {
+    transform: translate(93px, 20px);
+}
+
+.t-right {
+    transform: translate(166px, 93px);
+}
+
+.t-bottom {
+    transform: translate(93px, 166px);
+}
+
+.t-left {
+    transform: translate(20px, 93px);
+}
